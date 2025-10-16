@@ -1,0 +1,245 @@
+<!doctype html>
+
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MÚLTIPLOS EN EQUILIBRIO • Jenga Matemático MCM</title>
+  <meta name="description" content="Página informativa del Jenga Matemático 'Múltiplos en equilibrio' — proyecto didáctico para practicar MCM." />
+  <style>
+    :root{
+      --bg:#0f172a; --card:#ffffff; --accent1:#ff6b6b; --accent2:#ffd166; --accent3:#6bf0c1; --glass: rgba(255,255,255,0.06);
+      --radius:14px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    html,body{height:100%;margin:0;background: linear-gradient(135deg,#0b1220 0%, #0f2540 40%, #001f3f 100%);color:#0b1220}
+    header{padding:28px 18px;display:flex;align-items:center;gap:18px;justify-content:space-between}
+    .brand{display:flex;gap:16px;align-items:center}
+    .title{color:white;font-size:20px;font-weight:700}
+    .subtitle{color:rgba(255,255,255,0.85);font-size:13px}
+    nav{display:flex;gap:8px}
+    button.navbtn{background:linear-gradient(90deg,var(--accent1),var(--accent3));border:none;color:white;padding:8px 12px;border-radius:999px;cursor:pointer;font-weight:600;box-shadow:0 6px 18px rgba(11,17,34,0.4)}main{max-width:1100px;margin:18px auto;padding:20px;}
+.grid{display:grid;grid-template-columns:1fr 360px;gap:18px}
+.card{background:var(--card);border-radius:var(--radius);padding:18px;box-shadow:0 8px 30px rgba(2,6,23,0.45)}
+.panel{background:linear-gradient(180deg,var(--glass), rgba(255,255,255,0.02));padding:14px;border-radius:12px;color:white}
+
+h2{margin:6px 0 12px;color:#0b1220}
+.section{margin-bottom:14px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+.section-content{display:none;padding-top:8px}
+.section-content.active{display:block}
+.integrantes li{margin:6px 0}
+.badge{display:inline-block;padding:6px 10px;border-radius:12px;background:linear-gradient(90deg,var(--accent2),#ffe6a7);font-weight:700}
+footer{max-width:1100px;margin:24px auto;color:#e6eef8;text-align:center}
+
+/* Mascota */
+.mascot{position:sticky;top:20px;padding:12px;border-radius:14px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.mascot .bubble{background:white;padding:10px;border-radius:12px;box-shadow:0 8px 30px rgba(2,6,23,0.25);max-width:260px}
+.mascot button{background:transparent;border:2px solid rgba(255,255,255,0.12);padding:8px;border-radius:10px;color:white;cursor:pointer}
+
+/* responsive */
+@media (max-width:900px){.grid{grid-template-columns:1fr;}.mascot{position:relative}}
+
+/* small helpers */
+pre{background:#0b1220;color:#dbeafe;padding:12px;border-radius:10px;overflow:auto}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <!-- simple logo with SVG -->
+      <svg width="62" height="62" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+        <rect x="2" y="2" width="60" height="60" rx="12" fill="#fff" opacity="0.06"/>
+        <g transform="translate(8 8)">
+          <rect width="48" height="48" rx="10" fill="#ffd166"/>
+          <text x="24" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0b1220">MCM</text>
+        </g>
+      </svg>
+      <div>
+        <div class="title">MÚLTIPLOS EN EQUILIBRIO</div>
+        <div class="subtitle">Jenga Matemático • Aprender MCM jugando</div>
+      </div>
+    </div>
+    <nav>
+      <button class="navbtn" data-target="quees">¿Qué es?</button>
+      <button class="navbtn" data-target="integrantes">Integrantes</button>
+      <button class="navbtn" data-target="nivel">Nivel</button>
+      <button class="navbtn" data-target="pensamiento">Pensamiento</button>
+      <button class="navbtn" data-target="objetivos">Objetivos</button>
+      <button class="navbtn" data-target="estructura">Estructura</button>
+      <button class="navbtn" data-target="manual">Manual</button>
+    </nav>
+  </header>  <main>
+    <div class="grid">
+      <div>
+        <section class="card section" id="quees">
+          <h2>¿Qué es "Múltiplos en equilibrio"?</h2>
+          <p class="section-summary">"Múltiplos en equilibrio" combina el juego Jenga con actividades para practicar el Mínimo Común Múltiplo (MCM). El objetivo es fortalecer el aprendizaje del MCM de forma práctica, colaborativa y lúdica, integrando estrategia y concentración al retirar bloques numerados según el resultado del MCM.</p>
+        </section><section class="card section" id="integrantes">
+      <h2>Integrantes</h2>
+      <ul class="integrantes">
+        <li>Helen Saray Zuluaga Rodrígues.</li>
+        <li>Angie Katherine Navarro Marín.</li>
+        <li>Gabriela Alejo Blanco.</li>
+        <li>Cristhian Adrián Montañez Tabares.</li>
+      </ul>
+    </section>
+
+    <section class="card section" id="nivel">
+      <h2>Nivel educativo al que va dirigido</h2>
+      <p>El Jenga del MCM está diseñado para estudiantes de <strong>sexto y séptimo grado</strong>. Busca desarrollar la capacidad de identificar múltiplos y calcular el Mínimo Común Múltiplo mediante la experimentación, el trabajo en equipo y la resolución de problemas de forma lúdica.</p>
+    </section>
+
+    <section class="card section" id="pensamiento">
+      <h2>Pensamiento matemático</h2>
+      <div class="section-content active">
+        <h3>Pensamiento numérico</h3>
+        <p>Los estudiantes calculan el MCM, trabajando con múltiplos y divisores y razonando sobre propiedades de los números naturales.</p>
+        <h3>Pensamiento variacional</h3>
+        <p>Se identifican patrones en los múltiplos y se reconoce el primer múltiplo común entre dos números.</p>
+        <h3>Pensamiento aleatorio</h3>
+        <p>La elección aleatoria de tarjetas introduce un elemento de probabilidad y sorpresa en la dinámica.</p>
+      </div>
+    </section>
+
+    <section class="card section" id="objetivos">
+      <h2>Objetivos</h2>
+      <h4>Objetivo general</h4>
+      <p>Favorecer el aprendizaje del Mínimo Común Múltiplo (MCM) mediante una dinámica lúdica que combine cálculo matemático con estrategia y concentración.</p>
+      <h4>Objetivos específicos</h4>
+      <ol>
+        <li>Diseñar actividades lúdicas en el Jenga basadas en el cálculo del MCM, orientadas a la comprensión y aplicación del concepto.</li>
+        <li>Promover habilidades de razonamiento lógico y resolución de problemas mediante la extracción y solución de tarjetas-problema.</li>
+        <li>Fomentar la colaboración, comunicación y aprendizaje significativo a través del trabajo en equipo durante el juego.</li>
+      </ol>
+    </section>
+
+    <section class="card section" id="estructura">
+      <h2>Estructura física y materiales</h2>
+      <p>El contenido completo (piezas, tarjetas y manual) se entrega en una caja grande y organizada. A continuación el detalle de los materiales:</p>
+      <ul>
+        <li><strong>54 piezas</strong> de madera en forma rectangular. Cada pieza está numerada con resultados de MCM (por ejemplo: 6, 12, 18...).</li>
+        <li><strong>Tarjetas laminadas</strong> con problemas (ej.: "Un estudiante hace ejercicios cada 1 día y otro cada 3 días. ¿Cada cuántos días los hacen el mismo día?") y un espacio para resolver.</li>
+        <li><strong>Manual de instrucciones</strong> con reglas y guía para la dinámica del juego.</li>
+      </ul>
+    </section>
+
+    <section class="card section" id="manual">
+      <h2>Manual de instrucciones y reglas</h2>
+      <ol>
+        <li>Los jugadores arman la torre de Jenga como siempre.</li>
+        <li>Antes de retirar un bloque, el jugador toma una carta de la bolsita.</li>
+        <li>En la carta aparece un problema matemático con dos números; el jugador calcula el MCM de esos números.</li>
+        <li>Una vez tiene el resultado, busca el bloque numerado con ese resultado y lo extrae con cuidado.</li>
+        <li>Si la torre se derrumba, se contabilizan los aciertos (bloques correctamente extraídos según su MCM). El equipo con más aciertos gana.</li>
+      </ol>
+      <p><strong>Notas sugeridas para el docente:</strong> considerar adaptar la dificultad de las tarjetas según el grupo, organizar rondas cronometradas para promover rapidez, y fomentar el trabajo en equipo explicando los pasos del cálculo en voz alta.</p>
+    </section>
+
+  </div>
+
+  <!-- columna derecha: mascota y accesos rápidos -->
+  <aside class="mascot">
+    <div class="card panel" style="width:100%">
+      <!-- Mascota SVG (ratón matemático) -->
+      <div style="display:flex;align-items:center;gap:12px">
+        <svg id="mouseSVG" width="92" height="92" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" role="img">
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0" stop-color="#ff6b6b"/>
+              <stop offset="1" stop-color="#ffd166"/>
+            </linearGradient>
+          </defs>
+          <circle cx="64" cy="64" r="60" fill="url(#g1)" opacity="0.12"/>
+          <!-- cuerpo -->
+          <ellipse cx="64" cy="72" rx="30" ry="24" fill="#fff" />
+          <!-- cabeza -->
+          <circle cx="64" cy="46" r="20" fill="#fff" />
+          <!-- ojos -->
+          <circle cx="56" cy="42" r="3" fill="#0b1220" />
+          <circle cx="72" cy="42" r="3" fill="#0b1220" />
+          <!-- bigotes -->
+          <line x1="44" y1="46" x2="56" y2="46" stroke="#0b1220" stroke-width="1.5"/>
+          <line x1="72" y1="46" x2="84" y2="46" stroke="#0b1220" stroke-width="1.5"/>
+          <!-- lápiz matemática -->
+          <rect x="52" y="80" width="24" height="6" rx="3" fill="#ffd166" transform="rotate(-18 64 83)" />
+          <text x="64" y="89" text-anchor="middle" font-weight="700" font-size="10" fill="#0b1220">∑</text>
+        </svg>
+        <div>
+          <strong style="color:white;display:block">Ratón Matemático</strong>
+          <small style="color:rgba(255,255,255,0.85)">Haz clic para que te dé una pista.</small>
+        </div>
+      </div>
+
+      <div class="bubble" id="mascotBubble">¡Hola! Soy tu ayudante. Pulsa el ratón para recibir una pista sobre el MCM.</div>
+      <div style="display:flex;gap:8px;margin-top:8px">
+        <button id="mascotBtn">Hablar</button>
+        <button id="toggleAll">Mostrar/Ocultar secciones</button>
+      </div>
+    </div>
+
+    <div class="card panel" style="width:100%">
+      <h4 style="margin:6px 0;color:white">Accesos rápidos</h4>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <button class="navbtn" data-target="quees">¿Qué es?</button>
+        <button class="navbtn" data-target="integrantes">Integrantes</button>
+        <button class="navbtn" data-target="manual">Manual</button>
+      </div>
+    </div>
+
+  </aside>
+</div>
+
+  </main>  <footer>
+    <small>Diseño: Equipo "Múltiplos en equilibrio" • Página informativa (sin juego interactivo integrado)</small>
+  </footer>  <script>
+    // Navegación entre secciones con botones
+    document.querySelectorAll('button.navbtn').forEach(btn=>{
+      btn.addEventListener('click',()=>{
+        const t = btn.dataset.target;
+        if(!t) return;
+        // hide all section contents
+        document.querySelectorAll('.section').forEach(s=> s.querySelector('.section-content')?.classList.remove('active'));
+        // make target visible by id
+        const target = document.getElementById(t);
+        if(target){
+          // add active to its .section-content if exists
+          const sc = target.querySelector('.section-content');
+          if(sc) sc.classList.add('active');
+          // scroll to it
+          target.scrollIntoView({behavior:'smooth', block:'center'});
+        }
+      })
+    })
+
+    // Initially expand pensamiento
+    document.querySelectorAll('.section').forEach(s=>{
+      const id = s.id;
+      if(id==='pensamiento') s.querySelector('.section-content').classList.add('active');
+    })
+
+    // Mascot interaction (tips)
+    const tips = [
+      'Para calcular MCM: descompón los números en factores primos y toma los de mayor exponente.',
+      'Ejemplo rápido: MCM(4,6) -> 4=2^2, 6=2*3 => tomar 2^2 y 3 => 12.',
+      'Si uno de los números es 1, el MCM es el otro número.',
+      'Pueden trabajar en parejas: uno extrae la tarjeta y el otro explica el procedimiento en voz alta.'
+    ];
+    const bubble = document.getElementById('mascotBubble');
+    const btn = document.getElementById('mascotBtn');
+    btn.addEventListener('click',()=>{
+      const r = Math.floor(Math.random()*tips.length);
+      bubble.textContent = tips[r];
+    });
+
+    // boton mostrar/ocultar secciones
+    let shown = true;
+    document.getElementById('toggleAll').addEventListener('click',()=>{
+      shown = !shown;
+      document.querySelectorAll('.section-content').forEach(el=>{
+        if(shown) el.classList.add('active'); else el.classList.remove('active');
+      });
+    });
+
+  </script></body>
+</html>
